@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="BUS_QLSTMN/BUS_QLSTMN.csproj" Id="162c5a91-092f-4f92-951b-da5903728bf6" />
+  <Project Path="DAL_QLSTMN/DAL_QLSTMN.csproj" Id="183952eb-b7e8-49eb-9172-c29dea03fb99" />
+  <Project Path="DAO_QLSTMN/DTO_QLSTMN.csproj" Id="8ac05148-b345-4e6a-9929-95952b5ec33f" />
+  <Project Path="UI_QLSTMN/UI_QLSTMN.csproj" Id="6d941f2f-dc4c-491d-b120-7e6ece11f70e" />
+</Solution>
