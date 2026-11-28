@@ -92,4 +92,3 @@ QL_SIEU_THI_MINI/
 
 ## 6. Hình ảnh giao diện (Screenshots)
 
-*(Có thể bổ sung ảnh chụp màn hình Đăng nhập, Màn hình Bán hàng POS, Duyệt phiếu nhập và Báo cáo Doanh thu RDLC vào thư mục `docs/screenshots/` để minh họa trực quan).*
